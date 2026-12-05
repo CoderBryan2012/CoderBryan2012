@@ -7,6 +7,7 @@
 ## 🏆Coddy Certificates
 [![](https://img.shields.io/badge/Coddy-Python_Fundamentals-blue)](https://coddy.tech/certifications/Gdm0Nw-python-ZP9neU)
 [![](https://img.shields.io/badge/Coddy-Python_Logic_&_Flow-blue)](https://coddy.tech/certifications/Gdm0Nw-python-C8r1xh)
+[![](https://img.shields.io/badge/Coddy-Python_Object_Oriented_Programming-blue)](https://coddy.tech/certifications/Gdm0Nw-python-XwYOnQ)
 
 
 <!---
