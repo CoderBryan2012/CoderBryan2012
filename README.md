@@ -1,7 +1,7 @@
 ## Welcome to my profile!
 ### Background
 * **Occupation:** Freshman.
-* **Core Technologies:** Python, Lua, Mathematics and Statistics.
+* **Core Technologies:** Python, Mathematics and Statistics.
 * **Content Creation:** Creator of a dedicated channel featuring my creations.
 
 ## 🏆Coddy Certificates
