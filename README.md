@@ -5,6 +5,9 @@
 * **Content Creation:** Creator of a dedicated channel featuring my creations.
 
 ## 🏆Coddy Certificates
+### 2026 Certificate Stats
+<img src="coddy-2026-stats.png" alt="Alt text" width="300">
+
 ### Python
 [![](https://img.shields.io/badge/Coddy-Python_Fundamentals-blue)](https://coddy.tech/certifications/Gdm0Nw-python-ZP9neU)
 [![](https://img.shields.io/badge/Coddy-Python_Logic_&_Flow-blue)](https://coddy.tech/certifications/Gdm0Nw-python-C8r1xh)
