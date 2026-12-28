@@ -6,7 +6,7 @@
 
 ## 🏆Coddy Certificates
 ### 2026 Certificate Stats
-<img src="coddy-2026-stats.png" alt="Alt text" width="300">
+<img src="images/coddy-2026-stats.png" alt="Coderbryan's 2026 Coddy Statistics" width="300">
 
 ### Python
 [![](https://img.shields.io/badge/Coddy-Python_Fundamentals-blue)](https://coddy.tech/certifications/Gdm0Nw-python-ZP9neU)
